@@ -122,4 +122,4 @@ I value technical quality, responsible innovation, multidisciplinary collaborati
 
 ---
 
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=3" width="100%" /> <strong>Building connections between technology, innovation and real-world impact.</strong> <br/> <sub>Alberto Fuentes-Fernández · Technology & Innovation</sub> </p>
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=3" width="100%" /> <strong>Building connections between technology, innovation and real-world impact.</strong> <br/> <sub>Alberto · Technology & Innovation</sub> </p>
