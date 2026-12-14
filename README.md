@@ -1,12 +1,14 @@
 # 👨‍💻 Alberto Boninse
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Technology+Consultant;Technical+%26+Innovation+Advisor;R%26D%26I+Project+Oversight;Technology+Strategy+%26+Innovation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=750\&lines=Technology+Consultant;Technical+%26+Innovation+Advisor;R%26D%26I+Project+Oversight;Technology+Strategy+%26+Innovation)" alt="Animated introduction" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Technology+Consultant;Technical+%26+Innovation+Advisor;R%26D%26I+Project+Oversight;Technology+Strategy+%26+Innovation" alt="Animated introduction" />
+</p>
 
-\<p align="center">   \<strong>Technology Consultant | Technical Advisor | Innovation & R&D Strategy\</strong> \</p>
+<h3 align="center">Technology Consultant | Technical Advisor | Innovation & R&D Strategy</h3>
 
-\<p align="center">
-&#x20; 📍 Seville, Spain \&nbsp;|\&nbsp; 🌍 International Experience \&nbsp;|\&nbsp; 🚀 Innovation & Technology
-\</p>
+<p align="center">
+  📍 Seville, Spain &nbsp;|&nbsp; 🌍 International Experience &nbsp;|&nbsp; 🚀 Innovation & Technology
+</p>
 
 ---
 
